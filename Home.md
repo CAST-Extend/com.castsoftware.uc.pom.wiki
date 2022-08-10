@@ -158,5 +158,8 @@ None
 # Extension versions Release Notes
 
 ## Version 1.0.2
-Initial public version. Package initialization. Ready for use.    
+Initial public version. Package initialization. Ready for use.   
+
+## Version 1.0.3
+Some enhancements to be described...    
   
