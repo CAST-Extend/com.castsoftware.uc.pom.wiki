@@ -53,7 +53,9 @@ It relies on Universal Analyzer and Extension SDK.
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-TODO : take the table with CSS3 , 4 and PG on Linux. 
+| CAST AIP release       | CSS 3 | CSS 4| PostgreSQL 10+ on Linux|
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
 
 <a name="configuration"></a>
 # Configuration instructions
