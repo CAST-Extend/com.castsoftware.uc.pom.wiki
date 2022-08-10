@@ -109,7 +109,7 @@ Custom objects will be created in Analysis Service as follow:
 ## List of custom objects
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
-| 2106007     |<img src="https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/XQuery_Module.ICO" alt="Module" width="32" height="32"> |POMProject         |
+| 2124003     |<img src="https://github.com/CAST-Extend/com.castsoftware.uc.pom/wiki/blob/master/POMProject.ICO" alt="POM Project" width="32" height="32"> |POM Project         |
 
 <a name="links"></a>
 ## List of links between custom objects
