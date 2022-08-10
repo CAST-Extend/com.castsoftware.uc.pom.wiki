@@ -63,7 +63,8 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 Once registered, this extension is integrated to the normal process of a Universal analysis.
 Since it does not bring its own discoverer, AIA need to **add manually a new Analysis Unit**, for Universal Analyzer, and select POM language as well as root of source files.
 
-![Manual AU configuration](https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/UA%20XQuery%20AU%20manual%20creation%20in%20CMS.png)
+
+![Manual AU configuration](https://github.com/CAST-Extend/com.castsoftware.uc.pom/blob/main/ConsoleConfig.PNG?raw=true)
 
 <a name="operation"></a>
 # Operation instructions
