@@ -161,5 +161,7 @@ None
 Initial public version. Package initialization. Ready for use.   
 
 ## Version 1.0.3
-Some enhancements to be described...    
-  
+FullName changed from groupdId.artifactId to groupdId:artifactId as per Maven standard
+
+## Version 1.0.4
+Technical changes (exception handling, logs, etc.)
